@@ -13,7 +13,7 @@
 4)Take the screenshot of the login screen of the Ubuntu OS
 ![Web capture_24-12-2023_204519_github com](https://github.com/73772121202/73772121202/assets/153160649/a7494a2a-29d9-4190-b872-7c47723674a5)
 
-#Q2 Git+GitHub
+# Q2 Git+GitHub
 1)Install Git in the Ubuntu VM
 ![WhatsApp Image 2023-12-09 at 3 49 02 PM](https://github.com/73772121202/73772121202/assets/153160649/cfec8e3a-dd0c-4aa3-a8e0-261e539d4896)
 
